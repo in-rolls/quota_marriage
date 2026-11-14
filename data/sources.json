@@ -1,32 +1,38 @@
 {
   "raj_panel_2005_2010": {
     "provider": "local_elections_rajasthan",
-    "ref": "8773067fefe9c0ff549d0c9d12688018f19a156a",
-    "path": "data/fin/elections/raj_05_10.parquet",
-    "sha256": "44f4a0f63fb9304b94525e574d6e8ba11365954d6c18525ce86ce5b70f1aa0c8"
+    "ref": "854c415c9a4bf3beef393c170419b1bf8f41b189",
+    "path": "data/release/linkage/sarpanch_2005_2010.parquet",
+    "sha256": "3507238fa021529cb2e79939df6f3a9662ef6989d78d44b65048421ba32b7a29"
   },
   "raj_panel_2005_2010_2015_2020": {
     "provider": "local_elections_rajasthan",
-    "ref": "8773067fefe9c0ff549d0c9d12688018f19a156a",
-    "path": "data/fin/elections/raj_05_20.parquet",
-    "sha256": "8332d9b6de3943cdaebbe8cd786f2c03d399f82b1585ecb1a7c6a6b6ccaa3f4d"
+    "ref": "854c415c9a4bf3beef393c170419b1bf8f41b189",
+    "path": "data/release/linkage/sarpanch_2005_2020.parquet",
+    "sha256": "a12d693532f2c42fd5bb6390a11633d3b682004bb838852300f7029fe2bbe406"
   },
   "raj_lgd_bridge": {
     "provider": "local_elections_rajasthan",
-    "ref": "8773067fefe9c0ff549d0c9d12688018f19a156a",
-    "path": "data/fin/elections/gp_lgd_crosswalk.parquet",
-    "sha256": "b2a87dd960845f575de246c3e4bc46ce4034f598903d02568324a4d177a6cef6"
+    "ref": "854c415c9a4bf3beef393c170419b1bf8f41b189",
+    "path": "data/release/linkage/gp_lgd_crosswalk.parquet",
+    "sha256": "3a30702011c86c2227542082f4dd44b83068d685d547de55736cbbebc27e0e40"
+  },
+  "raj_lgd_records": {
+    "provider": "local_elections_rajasthan",
+    "ref": "854c415c9a4bf3beef393c170419b1bf8f41b189",
+    "path": "data/release/linkage/sarpanch_lgd.parquet",
+    "sha256": "55920c4dc5843f6e8521a00c66482ce2f129c47e60b1f04bdbecb6c8067d0517"
   },
   "raj_lgd_directory": {
     "provider": "local_elections_rajasthan",
-    "ref": "8773067fefe9c0ff549d0c9d12688018f19a156a",
-    "path": "data/source/geography/lgd_raj_block_gp.csv",
+    "ref": "854c415c9a4bf3beef393c170419b1bf8f41b189",
+    "path": "data/reference/geography/lgd_raj_block_gp.csv",
     "sha256": "453fc82c673b31819f061166dda68de1148451f62c693bf2c6dfd871db96c06a"
   },
   "raj_village_mapping": {
     "provider": "local_elections_rajasthan",
-    "ref": "8773067fefe9c0ff549d0c9d12688018f19a156a",
-    "path": "data/source/geography/raj_village_gp_mapping_2024.csv",
+    "ref": "854c415c9a4bf3beef393c170419b1bf8f41b189",
+    "path": "data/reference/geography/raj_village_gp_mapping_2024.csv",
     "sha256": "469888c02b619802be44933fdb9a4a14e4c921c46712d6d4f15f83dc784342b6"
   },
   "up_panel_2005_2010": {

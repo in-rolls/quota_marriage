@@ -38,7 +38,12 @@ treatment_panel <- function(state, four_cycle = FALSE) {
     panel_name <- paste(waves, collapse = "_")
     panel <- arrow::read_parquet(source_path(paste0(state, "_panel_", panel_name)))
     geography <- arrow::read_parquet(source_path(paste0(state, "_lgd_bridge")))
-    if (state == "raj") {
+    if (state == "raj" && four_cycle) {
+        # The four-wave panel is keyed by its 2020 name; the bridge is keyed by 2010 names.
+        codes <- arrow::read_parquet(source_path("raj_lgd_records")) |>
+            dplyr::select(source_id_2010 = source_id, lgd_gp_code)
+        panel <- dplyr::left_join(panel, codes, by = "source_id_2010", relationship = "many-to-one")
+    } else if (state == "raj") {
         panel <- dplyr::left_join(panel, geography, by = "match_key", relationship = "many-to-one")
     } else {
         panel <- panel |>
