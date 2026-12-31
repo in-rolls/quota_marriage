@@ -111,3 +111,7 @@ MIT. See [LICENSE](LICENSE).
 _Powered by [Adjacent](https://github.com/gojiplus/adjacent)_
 
 <!-- adjacent:end -->
+
+## UP reservation sensitivity
+
+[Check UP marriage estimates using the printed election returns](audits/up_returns/README.md)
