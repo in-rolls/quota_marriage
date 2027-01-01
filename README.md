@@ -112,6 +112,8 @@ _Powered by [Adjacent](https://github.com/gojiplus/adjacent)_
 
 <!-- adjacent:end -->
 
-## UP reservation sensitivity
+## Sensitivity to Uttar Pradesh reservation records
 
-[Check UP marriage estimates using the printed election returns](audits/up_returns/README.md)
+Recoding reservations on the same 20,349 councils moves the estimated change in the share of men linked to a wife from 0.309 to 0.311 percentage points.
+
+[Compare the original coding, five verified corrections and all linked returns](audits/up_returns/README.md).

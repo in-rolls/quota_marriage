@@ -1,4 +1,4 @@
-# Check UP marriage estimates using the printed election returns
+# Marriage outcomes on the same electoral roll cohorts
 
 The estimated change in the share of men linked to a wife after the 2005 quota moves from 0.309 to 0.311 percentage points. The estimated age gap changes by less than a thousandth of a year.
 
@@ -23,5 +23,5 @@ It checks the [comparison](comparison.csv) against the aggregate tables
 for the [original](results/base), [five checked](results/five) and
 [broader](results/all) runs using base R.
 
-The [shared replay](https://github.com/in-rolls/quota_spending_review/tree/2acfc526f05a3773f1fb4e3d8c758fdc008554aa/audits/up_returns) records the source versions, input requirements
+The [shared replay](https://github.com/in-rolls/quota_spending_review/tree/a7f9967ee130747893183c0874ebee2f6b23eb20/audits/up_returns) records the source versions, input requirements
 and commands for rebuilding the estimates from the study snapshots.
